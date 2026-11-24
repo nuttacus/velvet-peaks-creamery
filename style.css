@@ -1,0 +1,171 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #FDEBD0; /* Vanilla */
+    color: #2E2E2E; /* Charcoal */
+}
+header, footer {
+    background-color: #F8B4C0; /* Strawberry */
+    color: #2E2E2E;
+    padding: 10px 0;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+nav ul li a {
+    text-decoration: none;
+    color: #2E2E2E; /* Charcoal */
+    background-color: #CFF4E2; /* Mint */
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+nav ul li a:hover {
+    background-color: #7EC8E3; /* Sky */
+    color: #2E2E2E;
+}
+main {
+    padding: 20px;
+    background-color: #FDEBD0; /* Vanilla */
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+h2 {
+    color: #F8B4C0; /* Strawberry */
+}
+h3 {
+    color: #7EC8E3; /* Sky */
+}
+.cta {
+    text-align: center;
+    background-color: #CFF4E2; /* Mint */
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(46,46,46,0.07);
+}
+.cta h2 {
+    margin-top: 0;
+    color: #2E2E2E;
+}
+.cta a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #F8B4C0; /* Strawberry */
+    color: #2E2E2E;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+.cta a:hover {
+    background-color: #7EC8E3; /* Sky */
+}
+.cta p a {
+    color: #2E2E2E;
+    text-decoration: underline;
+}
+.cta p a:hover {
+    color: #F8B4C0;
+}
+.branding h1 {
+    margin: 0;
+    color: #2E2E2E;
+}
+.cont {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.cont h2 {
+    margin-top: 0;
+}
+.cont p {
+    margin-bottom: 20px;
+}
+.cont ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+.cont ul li {
+    margin-bottom: 10px;
+}
+.cont form {
+    display: flex;
+    flex-direction: column;
+}
+.cont form label {
+    margin-bottom: 5px;
+}
+.cont form input, .cont form select, .cont form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #7EC8E3; /* Sky */
+    border-radius: 4px;
+    background-color: #FDEBD0; /* Vanilla */
+}
+.menu-filter {
+    max-width: 24rem;
+    margin: 0 0 12px;
+    padding: 10px;
+    border: 1px solid #7EC8E3; /* Sky */
+    border-radius: 4px;
+    background-color: #FDEBD0; /* Vanilla */
+}
+.cont form button {
+    padding: 10px;
+    background-color: #F8B4C0; /* Strawberry */
+    color: #2E2E2E;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.cont form button:hover {
+    background-color: #7EC8E3; /* Sky */
+}
+footer p {
+    margin: 5px 0;
+}
+footer a {
+    color: #2E2E2E;
+    text-decoration: underline;
+}
+footer a:hover {
+    color: #F8B4C0;
+}
+a[href="#main"] {
+    position: absolute;
+    left: 0;
+    top: -40px;
+    background: #7EC8E3;
+    color: #2E2E2E;
+    padding: 8px 12px;
+    border-radius: 0 0 8px 0;
+    z-index: 1000;
+    text-decoration: none;
+}
+a[href="#main"]:focus {
+    top: 0;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    nav ul li {
+        display: block;
+        margin-right: 0;
+    }
+}
